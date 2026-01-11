@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <!-- SEO -->
+    <meta name="description"
+        content="Diaa Mohamed – Front-End & Laravel Developer specialized in React, UI/UX, and scalable web applications.">
+    <meta name="keywords" content="Front-End Developer, Laravel, React, JavaScript, Cairo">
+    <meta name="author" content="Diaa Mohamed">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Diaa Mohamed | Front-End & Laravel Developer</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "accent-purple": "#a855f7",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0a0a0a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .glow-blue {
+            box-shadow: 0 0 40px -10px rgba(19, 91, 236, 0.5);
+        }
+
+        .glow-purple {
+            box-shadow: 0 0 40px -10px rgba(168, 85, 247, 0.5);
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(10, 10, 10, 0.8);
+        }
+
+        .text-gradient {
+            background: linear-gradient(90deg, #135bec, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        #scrollTopBtn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 48px;
+            height: 48px;
+            background: #135bec;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+    <!-- Top Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-white/5 px-6 md:px-20 lg:px-40 py-4">
+        <div class="max-w-[1200px] mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="size-8 bg-primary rounded-lg flex items-center justify-center glow-blue">
+                    <span class="material-symbols-outlined text-white text-xl">deployed_code</span>
+                </div>
+                <h2 class="text-xl font-black tracking-tighter uppercase dark:text-white">
+                    <a href="index.html">
+                        Diaa
+                        <span class="text-primary">Dev</span>
+                    </a>
+                </h2>
+            </div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">About</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html#work">Work</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html#contact">Contact</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=diaamohamed013@gmail.com" target="_blank"
+                    class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-full h-10 px-5 bg-primary text-white text-sm font-bold glow-blue hover:scale-105 transition-transform active:scale-95">
+                    <span>Hire Me</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="px-6 md:px-20 lg:px-40 py-16 md:py-24 max-w-[1200px] mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="flex flex-col gap-8 flex-1">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 w-fit">
+                        <span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+                        <span class="text-xs font-bold text-primary uppercase tracking-widest">Available for new
+                            projects</span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-black leading-none tracking-tight dark:text-white">
+                        Crafting <span class="text-gradient">Digital</span> Universe.
+                    </h1>
+                    <p class="text-lg text-slate-500 dark:text-slate-400 max-w-xl leading-relaxed">
+                        I build high-performance digital experiences with a focus on modern aesthetics and futuristic
+                        technology. Specializing in full-stack architecture and immersive UI design.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="about.html"
+                            class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary text-white text-base font-bold glow-blue hover:opacity-90 transition-opacity">
+                            About Me
+                        </a>
+                        <a href="#contact"
+                            class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 border border-white/10 bg-white/5 text-white text-base font-bold hover:bg-white/10 transition-colors">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="relative w-full lg:w-1/2 flex justify-center">
+                    <!-- Profile Glow Image -->
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-4 bg-gradient-to-tr from-primary to-accent-purple rounded-full blur-2xl opacity-20 group-hover:opacity-40 transition-opacity">
+                        </div>
+                        <div
+                            class="relative size-64 md:size-80 rounded-full border-4 border-white/10 overflow-hidden glow-blue bg-background-dark">
+                            <div class="w-full h-full bg-cover bg-center"
+                                data-alt="Portrait of a creative developer in high contrast lighting"
+                                style='background-image: url("images/myImage.jpg");'>
+                            </div>
+                        </div>
+                        <div
+                            class="absolute bottom-4 -right-4 bg-background-dark/80 backdrop-blur-md border border-white/10 p-4 rounded-xl shadow-2xl">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-accent-purple/20 p-2 rounded-lg">
+                                    <span class="material-symbols-outlined text-accent-purple">auto_awesome</span>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Experience</p>
+                                    <p class="text-sm font-bold text-white">2+ Years</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Tech Stack Horizontal -->
+        <section class="px-6 md:px-20 lg:px-40 py-10 bg-white/5 border-y border-white/5 overflow-hidden">
+            <div
+                class="max-w-[1200px] mx-auto flex items-center justify-between flex-wrap gap-8 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <div class="flex items-center gap-2 font-bold text-xl"><span
+                        class="material-symbols-outlined text-primary">terminal</span> React</div>
+                <div class="flex items-center gap-2 font-bold text-xl"><span
+                        class="material-symbols-outlined text-primary">data_object</span> JavaScript</div>
+                <div class="flex items-center gap-2 font-bold text-xl"><span
+                        class="material-symbols-outlined text-primary">palette</span> Tailwind</div>
+                <div class="flex items-center gap-2 font-bold text-xl"><span
+                        class="material-symbols-outlined text-primary">hub</span> Next.js</div>
+            </div>
+        </section>
+        <!-- Projects Header -->
+        <section class="px-6 md:px-20 lg:px-40 pt-20 pb-10 max-w-[1200px] mx-auto" id="work">
+            <div class="flex items-end justify-between mb-8">
+                <div>
+                    <h2 class="text-primary text-sm font-bold tracking-[0.2em] uppercase mb-2">Portfolio</h2>
+                    <h3 class="text-4xl font-black dark:text-white">Selected Works</h3>
+                </div>
+                <a class="group flex items-center gap-2 text-sm font-bold text-slate-400 hover:text-white transition-colors"
+                    href="work.html">
+                    View Archive
+                    <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+            </div>
+            <!-- Masonry Grid Style -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Large Project Card -->
+                <div
+                    class="md:col-span-2 group relative overflow-hidden rounded-xl aspect-[16/9] border border-white/10 bg-white/5">
+                    <div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
+                        style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCEJubIjgGc3olQXDxB5d1sA7URXr8S6UQMmkacfToSCOITBgCdhmjxiC-gbv15sBkMxA1401lGVKJXH8HdQFfA1PJj5ogkE-LpESUMWlIa6zia_8zKsnkRq0xlpKh6ds2dyhIaakM6wAuBX6LalMVlcBLx9rmh9rU_6oXAHoOI_r3ATw18O265KJ6DL0hcOqdXqoVqtk6Jfnnn8Lqg9ecbqdul4mYK8YPpdQ46BRGvB5f9ScBndCge-NB3VN8od1lcuZcunvVDKJc");'>
+                    </div>
+                    <div
+                        class="absolute inset-0 p-8 flex flex-col justify-end gap-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <div class="flex gap-2">
+                            <span
+                                class="bg-primary/20 text-primary text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">
+                                Laravel
+                            </span>
+                            <span
+                                class="bg-white/10 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">
+                                eCommerce
+                            </span>
+                        </div>
+                        <h4 class="text-3xl font-bold text-white">Shoppi</h4>
+                        <p
+                            class="text-slate-400 text-sm max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            Full-featured eCommerce platform with product search, cart system, secure checkout, and
+                            admin dashboard with role-based access.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Vertical Project Card -->
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4] border border-white/10 bg-white/5">
+                    <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+                        style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnhE8cZcyUgXUC0xUZ9jB1iudfprTHfeApvZJrgkpd0FyBBbfI6I73lsK181jOo8lVsazFOC2iuDWAcCUyCSn9IpQVeRJOx--64peNpJ2tmU5p1XfofE5hkgMd1vmOrVHCHASmWh7ZX6VjmzQB06HR11N9RoYzyoyWDDgxUZIibtBZwRXnHeZ8ZVTDyxOp0uyLhjeZQQ_XylbnrFUgxLzOvPLI4UHTWYq_3lupfehBrtNvPl9aU2HXDQsGuSvD1hMxI__E1J5Fvkw");'>
+                    </div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end gap-2">
+                        <span
+                            class="bg-accent-purple/20 text-accent-purple text-[10px] font-bold px-2 py-1 rounded w-fit uppercase tracking-tighter">
+                            Laravel
+                        </span>
+                        <h4 class="text-xl font-bold text-white">Book Store</h4>
+                        <span class="material-symbols-outlined text-white/50">open_in_new</span>
+                    </div>
+                </div>
+
+                <!-- Regular Project Card -->
+                <div class="group relative overflow-hidden rounded-xl aspect-square border border-white/10 bg-white/5">
+                    <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+                        style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0X80Pm4JESzUuws9gasIVJ87zAYDg6zqL66GUUIBCrYLsXo9xQrRXdg2ImVdMozkotVVR4EN6gzxt2i-c-e0L6ogCu2-2KNQWtnupJWipY_eJEvM6IieGxSA4Ka3qyiZILfb3_Lzwj10rqS4sX7x8h9Hk2tD01hiFYHHN1eLleJ0zxe0VA6yM6FVmkkd42O4Y_BG-xIZX64GtAiQOg0SqGYtOOJTsO9btPOqleEP1gJ_rjViF_Ze63Z2c_czyA1wktIZjZq2tCK4");'>
+                    </div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end gap-2">
+                        <span
+                            class="bg-primary/20 text-primary text-[10px] font-bold px-2 py-1 rounded w-fit uppercase tracking-tighter">
+                            JavaScript
+                        </span>
+                        <h4 class="text-xl font-bold text-white">Weather App</h4>
+                    </div>
+                </div>
+
+                <!-- Another Large Project Card -->
+                <div
+                    class="md:col-span-2 group relative overflow-hidden rounded-xl aspect-[16/9] border border-white/10 bg-white/5">
+                    <div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
+                        style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuACNL3oZwi4-b9LUxaScOjp6xxOcSimp7v5MkA06Ehgnx5AGj8FU3J4w-3dcIv5WI3X1sflOdW67Teg_yp9wkuKi6HBlb9b5XVdMwXeck4G7VsO8BHV_djzbM3t3GAv34GnWrU_v2NYdhZoKEj0gjIZ8ejOvdVqMzHxLKt1mRlvRbkXaxMugauv8Gv4Cvzw-V_yJNRHp-H8cI7ldywFDW3maCVcDG-rw2JwmekObYh3EtX-V1ZzbHTq9-5jShkCMaQWZYmVI-eKeC8");'>
+                    </div>
+                    <div
+                        class="absolute inset-0 p-8 flex flex-col justify-end gap-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <div class="flex gap-2">
+                            <span
+                                class="bg-emerald-500/20 text-emerald-500 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">
+                                React
+                            </span>
+                            <span
+                                class="bg-white/10 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">
+                                Redux
+                            </span>
+                        </div>
+                        <h4 class="text-3xl font-bold text-white">CRUD App</h4>
+                        <p
+                            class="text-slate-400 text-sm max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            React application with full CRUD functionality using Redux Toolkit, async actions, and
+                            modular state management.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- Services/Skills Section -->
+        <section class="px-6 md:px-20 lg:px-40 py-24 max-w-[1200px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+                <div>
+                    <h2 class="text-accent-purple text-sm font-bold tracking-[0.2em] uppercase mb-4">Specialization</h2>
+                    <h3 class="text-4xl font-black mb-8 dark:text-white leading-tight">I bridge the gap between
+                        <br /><span class="text-gradient">Design &amp; Engineering.</span></h3>
+                    <p class="text-slate-400 mb-10 leading-relaxed">
+                        In a world of templated designs, I focus on custom, high-performance solutions that help brands
+                        stand out in the digital noise.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 group cursor-default">
+                            <div
+                                class="size-12 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-primary/50 transition-colors">
+                                <span class="material-symbols-outlined text-primary">data_object</span>
+                            </div>
+                            <span class="text-lg font-bold group-hover:text-primary transition-colors">Full-Stack
+                                Architecture</span>
+                        </div>
+                        <div class="flex items-center gap-4 group cursor-default">
+                            <div
+                                class="size-12 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-accent-purple/50 transition-colors">
+                                <span class="material-symbols-outlined text-accent-purple">draw</span>
+                            </div>
+                            <span class="text-lg font-bold group-hover:text-accent-purple transition-colors">UX/UI
+                                Design Systems</span>
+                        </div>
+                        <div class="flex items-center gap-4 group cursor-default">
+                            <div
+                                class="size-12 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-primary/50 transition-colors">
+                                <span class="material-symbols-outlined text-primary">speed</span>
+                            </div>
+                            <span class="text-lg font-bold group-hover:text-primary transition-colors">Performance
+                                Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div
+                        class="p-6 rounded-2xl bg-white/5 border border-white/10 glow-purple flex flex-col gap-4 hover:bg-white/10 transition-colors">
+                        <span class="material-symbols-outlined text-4xl text-accent-purple">deployed_code</span>
+                        <h4 class="text-xl font-bold text-white">Product Strategy</h4>
+                        <p class="text-sm text-slate-500">Defining goals and mapping out the perfect user journey.</p>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white/5 border border-white/10 glow-blue flex flex-col gap-4 mt-8 hover:bg-white/10 transition-colors">
+                        <span class="material-symbols-outlined text-4xl text-primary">bolt</span>
+                        <h4 class="text-xl font-bold text-white">Rapid Prototyping</h4>
+                        <p class="text-sm text-slate-500">Turning abstract ideas into clickable, functional reality
+                            fast.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="px-6 md:px-20 lg:px-40 py-24 mb-20" id="contact">
+            <div
+                class="max-w-[1200px] mx-auto bg-gradient-to-br from-primary/10 to-accent-purple/10 rounded-3xl p-10 md:p-20 border border-white/10 relative overflow-hidden">
+
+                <div class="absolute top-0 right-0 -mt-20 -mr-20 size-80 bg-primary/20 blur-[100px] rounded-full"></div>
+                <div
+                    class="absolute bottom-0 left-0 -mb-20 -ml-20 size-80 bg-accent-purple/20 blur-[100px] rounded-full">
+                </div>
+
+                <div class="relative z-10 flex flex-col items-center text-center max-w-2xl mx-auto gap-8">
+                    <h2 class="text-5xl md:text-6xl font-black dark:text-white tracking-tight">
+                        Ready to build something <span class="text-gradient">epic?</span>
+                    </h2>
+
+                    <p class="text-slate-400 text-lg">
+                        Currently accepting freelance projects and interesting collaborations.
+                        Let’s make something amazing together.
+                    </p>
+
+                    <!-- Actions -->
+                    <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+                        <a href="mailto:diaamohamed013@gmail.com"
+                            class="flex-1 p-4 cursor-pointer flex items-center justify-center rounded-lg h-14 bg-white text-background-dark text-base font-bold hover:bg-white/90 transition-colors">
+                            Send Email
+                        </a>
+
+                        <a href="tel:01118398483"
+                            class="flex-1 p-4 cursor-pointer flex items-center justify-center rounded-lg h-14 border border-white/20 bg-transparent text-white text-base font-bold hover:bg-white/5 transition-colors">
+                            Call Me
+                        </a>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="flex gap-8 mt-10">
+                        <a href="https://github.com/diaamohamed013" target="_blank"
+                            class="text-slate-400 hover:text-white transition-colors">
+                            GitHub
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/diaa-mohamed-013/" target="_blank"
+                            class="text-slate-400 hover:text-white transition-colors">
+                            LinkedIn
+                        </a>
+
+                        <a href="mailto:diaamohamed013@gmail.com"
+                            class="text-slate-400 hover:text-white transition-colors">
+                            Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="px-6 md:px-20 lg:px-40 py-12 border-t border-white/5 bg-background-dark">
+            <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+
+                <!-- Brand -->
+                <div class="flex items-center gap-3">
+                    <div class="size-6 bg-white/10 rounded flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white text-xs">deployed_code</span>
+                    </div>
+                    <h2 class="text-sm font-black tracking-tighter uppercase text-white">DiaaDev</h2>
+                </div>
+
+                <!-- Social Links -->
+                <div class="flex gap-8 items-center">
+                    <!-- GitHub -->
+                    <a href="https://github.com/diaamohamed013" target="_blank"
+                        class="flex items-center gap-2 text-slate-500 hover:text-white transition-colors text-xs font-bold uppercase tracking-widest">
+                        <span class="material-symbols-outlined text-sm">code</span>
+                        GitHub
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/diaa-mohamed-013/" target="_blank"
+                        class="flex items-center gap-2 text-slate-500 hover:text-white transition-colors text-xs font-bold uppercase tracking-widest">
+                        <span class="material-symbols-outlined text-sm">business_center</span>
+                        LinkedIn
+                    </a>
+
+                    <!-- Email -->
+                    <a href="mailto:diaamohamed013@gmail.com"
+                        class="flex items-center gap-2 text-slate-500 hover:text-white transition-colors text-xs font-bold uppercase tracking-widest">
+                        <span class="material-symbols-outlined text-sm">mail</span>
+                        Email
+                    </a>
+
+                    <!-- Phone -->
+                    <a href="tel:01118398483"
+                        class="flex items-center gap-2 text-slate-500 hover:text-white transition-colors text-xs font-bold uppercase tracking-widest">
+                        <span class="material-symbols-outlined text-sm">call</span>
+                        Call
+                    </a>
+                </div>
+
+                <!-- Copyright -->
+                <p class="text-slate-500 text-[10px] font-medium uppercase tracking-[0.2em]">
+                    © 2026 Built with Passion
+                </p>
+
+            </div>
+        </footer>
+
+    </main>
+    <button id="scrollTopBtn">
+        <span class="material-symbols-outlined">arrow_upward</span>
+    </button>
+
+    <script>
+        const btn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+            btn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+        });
+        btn.onclick = () => window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    </script>
+</body>
+
+</html>
